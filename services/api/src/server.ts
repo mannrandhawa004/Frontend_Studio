@@ -460,7 +460,7 @@ app.delete("/api/v1/admin/templates/:id", auth, async (q, r) => {
   }
 
   // Delete storage folder for the template
-  const folderPath = path.join(root, "templates", q.params.id);
+  const folderPath = path.join(root, "templates", String(q.params.id));
   if (existsSync(folderPath)) {
     try {
       await rm(folderPath, { recursive: true, force: true });
@@ -736,6 +736,7 @@ app.post(
 
 // Serve static previews
 const previewsRoot = path.join(root, "templates");
+const PREVIEW_COOKIE = "preview_ctx";
 
 // The preview is embedded in an iframe from a different origin (the web app
 // on :3000 in dev, or another host in production). X-Frame-Options: SAMEORIGIN
@@ -747,16 +748,53 @@ app.use(
     res.setHeader("Access-Control-Allow-Origin", "*");
     next();
   },
+  (req, res, next) => {
+    // Remember which preview served the document. Built templates often emit
+    // root-absolute asset URLs ("/images/x.jpg"), and those requests do not
+    // always carry a usable Referer. The cookie lets us resolve them anyway.
+    const match = req.path.match(
+      /^\/([^/]+)\/output\/([^/]+)\/(?:index\.html)?$/,
+    );
+    if (
+      match &&
+      /^[A-Za-z0-9._-]+$/.test(match[1]) &&
+      /^[A-Za-z0-9._-]+$/.test(match[2])
+    ) {
+      res.cookie(PREVIEW_COOKIE, `${match[1]}:${match[2]}`, {
+        path: "/",
+        sameSite: "lax",
+        httpOnly: true,
+      });
+    }
+    next();
+  },
   express.static(previewsRoot),
 );
 
 // Built templates commonly reference assets with root-relative paths such as
 // "/images/hero.jpg" or "/assets/app.js". Those requests hit the server root
 // instead of the template's output folder, so the images 404 inside the
-// preview. Use the referer to find the preview that requested the asset and
-// serve the file from that template's output directory. This keeps the
-// original absolute paths working, both in the modal and in a new tab.
+// preview. Resolve them from the preview that served the document, using the
+// Referer when available and the preview cookie as a fallback. This keeps the
+// original absolute paths working in the modal, in a new tab, and when the
+// browser strips the Referer header.
 const previewRefererPattern = /\/previews\/([^/]+)\/output\/([^/]+)\//;
+
+function readCookie(header: string | undefined, name: string): string | null {
+  if (!header) return null;
+  for (const part of header.split(";")) {
+    const idx = part.indexOf("=");
+    if (idx < 0) continue;
+    if (part.slice(0, idx).trim() !== name) continue;
+    const raw = part.slice(idx + 1).trim();
+    try {
+      return decodeURIComponent(raw);
+    } catch {
+      return raw;
+    }
+  }
+  return null;
+}
 
 app.use((req, res, next) => {
   if (req.method !== "GET" && req.method !== "HEAD") return next();
@@ -765,20 +803,33 @@ app.use((req, res, next) => {
     return next();
   }
 
-  const referer = req.get("referer");
-  if (!referer) return next();
+  let templateId: string | undefined;
+  let version: string | undefined;
 
-  let refererPath = "";
-  try {
-    refererPath = new URL(referer).pathname;
-  } catch {
-    return next();
+  const referer = req.get("referer");
+  if (referer) {
+    try {
+      const match = new URL(referer).pathname.match(previewRefererPattern);
+      if (match) {
+        templateId = match[1];
+        version = match[2];
+      }
+    } catch {}
   }
 
-  const match = refererPath.match(previewRefererPattern);
-  if (!match) return next();
+  if (!templateId || !version) {
+    const cookie = readCookie(req.headers.cookie, PREVIEW_COOKIE);
+    if (cookie) {
+      const parts = cookie.split(":");
+      if (parts.length === 2) {
+        templateId = parts[0];
+        version = parts[1];
+      }
+    }
+  }
 
-  const [, templateId, version] = match;
+  if (!templateId || !version) return next();
+
   if (
     !/^[A-Za-z0-9._-]+$/.test(templateId) ||
     !/^[A-Za-z0-9._-]+$/.test(version)

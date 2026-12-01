@@ -1,6 +1,50 @@
 {
   "templates": [
     {
+      "id": "tpl_band_booth_89f8e3",
+      "slug": "band-booth",
+      "title": "Band Booth",
+      "category": "Agency",
+      "framework": "vite-react-static",
+      "tags": [
+        "Tailwind"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-01T15:17:02.100Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "dist/favicon.svg",
+        "dist/fonts/barlow-condensed-LICENSE.txt",
+        "dist/fonts/dm-sans-LICENSE.txt",
+        "dist/images/amp-detail.jpg",
+        "dist/images/amp-warm.jpg",
+        "dist/images/aqua-room.jpg",
+        "dist/images/band-session.jpg",
+        "dist/images/blue-room.jpg",
+        "dist/images/booth-detail.jpg",
+        "dist/images/drum-session.jpg",
+        "dist/images/full-band.jpg",
+        "dist/images/keyboard-session.jpg",
+        "dist/images/neon-session.jpg",
+        "dist/images/pa-hire.jpg",
+        "dist/images/rehearsal-hero.jpg",
+        "dist/images/sax-session.jpg",
+        "dist/images/studio-dark.jpg",
+        "dist/images/tbb-logo-ink.png",
+        "dist/images/tbb-logo.png",
+        "dist/images/team-bec.jpg",
+        "dist/images/team-maurice.jpg",
+        "dist/images/vocal-energy.jpg",
+        "dist/images/vocal-session.jpg",
+        "dist/index.html",
+        "dist/_redirects"
+      ],
+      "publishedVersion": 1
+    },
+    {
       "id": "tpl_aura_foods_bd4057",
       "slug": "aura-foods",
       "title": "Aura Foods",
@@ -246,6 +290,24 @@
     }
   ],
   "jobs": [
+    {
+      "id": "job_248270c7",
+      "templateId": "tpl_band_booth_89f8e3",
+      "templateTitle": "Band Booth",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-01T14:57:32.747Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_f10bbba1",
+      "templateId": "tpl_band_booth_a3f26b",
+      "templateTitle": "Band Booth",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-01T14:44:20.459Z",
+      "message": "Template preview is ready and verified."
+    },
     {
       "id": "job_37f643aa",
       "templateId": "tpl_aura_foods_bd4057",
