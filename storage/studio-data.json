@@ -1,6 +1,65 @@
 {
   "templates": [
     {
+      "id": "tpl_tennis_court_264da4",
+      "slug": "tennis-court",
+      "title": "Tennis_court",
+      "category": "Agency",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-13T14:51:08.558Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "dist/images/hero-tennis.jpg",
+        "dist/index.html"
+      ],
+      "publishedVersion": 1
+    },
+    {
+      "id": "tpl_portfolio_2_3cef80",
+      "slug": "portfolio-2",
+      "title": "Noha Adeyemi",
+      "category": "Portfolio",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-13T14:49:13.126Z",
+      "version": 2,
+      "history": [
+        {
+          "version": 1,
+          "title": "Portfolio_2",
+          "description": "",
+          "updatedAt": "2026-12-13T14:46:46.399Z"
+        }
+      ],
+      "sourceFiles": [
+        "dist/favicon.svg",
+        "dist/images/desk-scene.jpg",
+        "dist/images/hero-character-cutout.webp",
+        "dist/images/work-books.jpg",
+        "dist/images/work-brand.jpg",
+        "dist/images/work-brandbook.jpg",
+        "dist/images/work-character.jpg",
+        "dist/images/work-digital.jpg",
+        "dist/images/work-feed.jpg",
+        "dist/images/work-packaging.jpg",
+        "dist/images/work-type.jpg",
+        "dist/index.html"
+      ],
+      "publishedVersion": 1
+    },
+    {
       "id": "tpl_band_booth_89f8e3",
       "slug": "band-booth",
       "title": "Band Booth",
@@ -290,6 +349,60 @@
     }
   ],
   "jobs": [
+    {
+      "id": "job_83ca4200",
+      "templateId": "tpl_tennis_court_264da4",
+      "templateTitle": "Tennis_court",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-13T14:50:59.979Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_84509c49",
+      "templateId": "tpl_portfolio_2_3cef80",
+      "templateTitle": "Portfolio_2",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-13T14:46:37.294Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_c1e26f6a",
+      "templateId": "tpl_portfolio_2_3cef80",
+      "templateTitle": "Portfolio_2",
+      "status": "failed",
+      "stage": "Failed",
+      "createdAt": "2026-12-13T14:44:40.138Z",
+      "message": "Could not find index.html. For React templates, upload your build output (dist/ folder or dist.zip) containing index.html."
+    },
+    {
+      "id": "job_5b0ee13a",
+      "templateId": "tpl_portfolio_2_3cef80",
+      "templateTitle": "Portfolio_2",
+      "status": "failed",
+      "stage": "Failed",
+      "createdAt": "2026-12-13T14:44:03.627Z",
+      "message": "Could not find index.html. For React templates, upload your build output (dist/ folder or dist.zip) containing index.html."
+    },
+    {
+      "id": "job_5b9e1cd1",
+      "templateId": "tpl_portfolio_2_3cef80",
+      "templateTitle": "Portfolio_2",
+      "status": "failed",
+      "stage": "Failed",
+      "createdAt": "2026-12-13T14:42:53.670Z",
+      "message": "Could not find index.html. For React templates, upload your build output (dist/ folder or dist.zip) containing index.html."
+    },
+    {
+      "id": "job_dba39792",
+      "templateId": "tpl_95_872bab",
+      "templateTitle": "95",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-07T15:55:45.805Z",
+      "message": "Template preview is ready and verified."
+    },
     {
       "id": "job_248270c7",
       "templateId": "tpl_band_booth_89f8e3",
