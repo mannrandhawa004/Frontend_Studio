@@ -1,6 +1,126 @@
 {
   "templates": [
     {
+      "id": "tpl_follow_art_a78645",
+      "slug": "follow-art",
+      "title": "Follow Art",
+      "category": "Experiment",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "failed",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-15T15:42:55.890Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "build/chunks/node_modules_20v-8wlfss9m1._.js",
+        "build/chunks/node_modules_20v-8wlfss9m1._.js.map",
+        "build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_0tp-k2vy8nj6i._.js",
+        "build/chunks/pool_entry-[turbopack-node]_transforms_postcss_ts_0tp-k2vy8nj6i._.js.map",
+        "build/chunks/[root-of-the-server]__05i36w1t4lzaf._.js",
+        "build/chunks/[root-of-the-server]__05i36w1t4lzaf._.js.map",
+        "build/chunks/[root-of-the-server]__1kki86fknkq7y._.js",
+        "build/chunks/[root-of-the-server]__1kki86fknkq7y._.js.map",
+        "build/chunks/[turbopack-node]_transforms_postcss_ts_1gfkiq9iz8yb8._.js",
+        "build/chunks/[turbopack-node]_transforms_postcss_ts_1gfkiq9iz8yb8._.js.map",
+        "build/chunks/[turbopack]_runtime.js",
+        "build/chunks/[turbopack]_runtime.js.map",
+        "build/package.json"
+      ]
+    },
+    {
+      "id": "tpl_zehnshen_91df16",
+      "slug": "zehnshen",
+      "title": "zehnshen",
+      "category": "Portfolio",
+      "framework": "vite-react-static",
+      "tags": [
+        "Tailwind"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-15T15:39:56.314Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "dist/index.html"
+      ],
+      "publishedVersion": 1
+    },
+    {
+      "id": "tpl_vestra_8e6d27",
+      "slug": "vestra",
+      "title": "vestra",
+      "category": "Ecommerce",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-15T15:38:41.970Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "dist/index.html"
+      ],
+      "publishedVersion": 1
+    },
+    {
+      "id": "tpl_vanista_ae5130",
+      "slug": "vanista",
+      "title": "vanista",
+      "category": "Portfolio",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-15T15:36:01.876Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "dist/favicon.svg",
+        "dist/images/about-collage.jpg",
+        "dist/images/graphite-project.jpg",
+        "dist/images/hero-lilies-mobile.jpg",
+        "dist/images/hero-lilies-small.jpg",
+        "dist/index.html"
+      ],
+      "publishedVersion": 1
+    },
+    {
+      "id": "tpl_sunova_6def47",
+      "slug": "sunova",
+      "title": "sunova",
+      "category": "Agency",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-15T15:34:12.858Z",
+      "version": 1,
+      "history": [],
+      "sourceFiles": [
+        "dist/images/hero-turbine.jpg",
+        "dist/images/hill-panels.jpg",
+        "dist/images/solar-meadow.jpg",
+        "dist/images/turbine-solar.jpg",
+        "dist/index.html"
+      ],
+      "publishedVersion": 1
+    },
+    {
       "id": "tpl_tennis_court_264da4",
       "slug": "tennis-court",
       "title": "Tennis_court",
@@ -349,6 +469,69 @@
     }
   ],
   "jobs": [
+    {
+      "id": "job_f1de8a7b",
+      "templateId": "tpl_follow_art_a78645",
+      "templateTitle": "Follow Art",
+      "status": "failed",
+      "stage": "Failed",
+      "createdAt": "2026-12-15T15:42:54.677Z",
+      "message": "Could not find index.html. For React templates, upload your build output (dist/ folder or dist.zip) containing index.html."
+    },
+    {
+      "id": "job_c3295eea",
+      "templateId": "tpl_zehnshen_91df16",
+      "templateTitle": "zehnshen",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-15T15:39:40.316Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_a7971a7d",
+      "templateId": "tpl_vestra_8e6d27",
+      "templateTitle": "vestra",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-15T15:38:36.734Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_b359083b",
+      "templateId": "tpl_vestra_8e6d27",
+      "templateTitle": "vestra",
+      "status": "failed",
+      "stage": "Failed",
+      "createdAt": "2026-12-15T15:38:10.793Z",
+      "message": "Could not find index.html. For React templates, upload your build output (dist/ folder or dist.zip) containing index.html."
+    },
+    {
+      "id": "job_a9f9cf43",
+      "templateId": "tpl_vestra_8e6d27",
+      "templateTitle": "vestra",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-15T15:37:56.809Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_43ca9caa",
+      "templateId": "tpl_vanista_ae5130",
+      "templateTitle": "vanista",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-15T15:35:47.603Z",
+      "message": "Template preview is ready and verified."
+    },
+    {
+      "id": "job_311ffc70",
+      "templateId": "tpl_sunova_6def47",
+      "templateTitle": "sunova",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-15T15:34:01.561Z",
+      "message": "Template preview is ready and verified."
+    },
     {
       "id": "job_83ca4200",
       "templateId": "tpl_tennis_court_264da4",
