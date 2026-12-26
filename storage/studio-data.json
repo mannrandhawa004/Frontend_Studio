@@ -1,6 +1,47 @@
 {
   "templates": [
     {
+      "id": "tpl_by_spercturm_a23d72",
+      "slug": "by-spercturm",
+      "title": "Byte Spercturm",
+      "category": "Agency",
+      "framework": "vite-react-static",
+      "tags": [
+        "React"
+      ],
+      "description": "",
+      "status": "published",
+      "accent": "linear-gradient(145deg,#3c554b,#9abca8)",
+      "updatedAt": "2026-12-21T18:00:53.325Z",
+      "version": 2,
+      "history": [
+        {
+          "version": 1,
+          "title": "By Spercturm",
+          "description": "",
+          "updatedAt": "2026-12-21T18:00:18.857Z"
+        }
+      ],
+      "sourceFiles": [
+        "dist/font-licenses.txt",
+        "dist/images/advertising.webp",
+        "dist/images/cobalt-mobile.webp",
+        "dist/images/cobalt.webp",
+        "dist/images/connect-life.webp",
+        "dist/images/emerald-mobile.webp",
+        "dist/images/emerald.webp",
+        "dist/images/local-search.webp",
+        "dist/images/melbourne.webp",
+        "dist/images/saathi-travel.webp",
+        "dist/images/vermilion-mobile.webp",
+        "dist/images/vermilion.webp",
+        "dist/images/web-development.webp",
+        "dist/index.html",
+        "dist/mark.svg"
+      ],
+      "publishedVersion": 1
+    },
+    {
       "id": "tpl_follow_art_a78645",
       "slug": "follow-art",
       "title": "Follow Art",
@@ -469,6 +510,15 @@
     }
   ],
   "jobs": [
+    {
+      "id": "job_e50f28a4",
+      "templateId": "tpl_by_spercturm_a23d72",
+      "templateTitle": "By Spercturm",
+      "status": "success",
+      "stage": "Complete",
+      "createdAt": "2026-12-21T18:00:13.652Z",
+      "message": "Template preview is ready and verified."
+    },
     {
       "id": "job_f1de8a7b",
       "templateId": "tpl_follow_art_a78645",
