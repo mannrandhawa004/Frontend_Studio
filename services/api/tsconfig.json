@@ -10,7 +10,8 @@
     "resolveJsonModule": true,
     "strict": false,
     "skipLibCheck": true,
-    "sourceMap": true
+    "sourceMap": true,
+    "types": ["./worker-configuration.d.ts", "node"]
   },
   "include": ["src/**/*.ts"]
 }

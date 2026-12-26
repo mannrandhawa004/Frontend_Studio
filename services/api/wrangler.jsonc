@@ -1,0 +1,6 @@
+{
+  "name": "frontend-studio-api",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-26",
+  "compatibility_flags": ["nodejs_compat"]
+}

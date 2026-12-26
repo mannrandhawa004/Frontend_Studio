@@ -859,9 +859,33 @@ app.use((req, res, next) => {
   res.sendFile(filePath);
 });
 
+// services/api/src/server.ts
 const port = Number(process.env.PORT || 4000);
-load().then(() => {
-  app.listen(port, () => {
-    console.log(`Tessera API listening on http://localhost:${port}`);
-  });
+
+let loadPromise: Promise<void> | null = null;
+export function ensureLoaded() {
+  if (!loadPromise) {
+    loadPromise = load().catch((err) => {
+      loadPromise = null;
+      throw err;
+    });
+  }
+  return loadPromise;
+}
+
+// Put this middleware before your route handlers
+app.use(async (_req, _res, next) => {
+  try {
+    await ensureLoaded();
+    next();
+  } catch (err) {
+    next(err);
+  }
 });
+
+app.listen(port, () => {
+  console.log(`Tessera API listening on http://localhost:${port}`);
+});
+
+export default app;
+
