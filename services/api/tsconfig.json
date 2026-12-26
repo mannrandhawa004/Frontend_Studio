@@ -11,7 +11,7 @@
     "strict": false,
     "skipLibCheck": true,
     "sourceMap": true,
-    "types": ["./worker-configuration.d.ts", "node"]
+    "types": ["node"]
   },
-  "include": ["src/**/*.ts"]
+  "include": ["src/**/*.ts", "./worker-configuration.d.ts"]
 }
