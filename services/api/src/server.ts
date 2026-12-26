@@ -48,18 +48,29 @@ type J = {
 };
 
 // Always resolve to the monorepo root storage directory
-function getStorageRoot(): string {
-  if (process.env.STORAGE_DIR) {
-    return path.resolve(process.env.STORAGE_DIR);
+// function getStorageRoot(): string {
+//   if (process.env.STORAGE_DIR) {
+//     return path.resolve(process.env.STORAGE_DIR);
+//   }
+//   if (existsSync(path.resolve(process.cwd(), "apps", "web"))) {
+//     return path.resolve(process.cwd(), "storage");
+//   }
+//   const upTwo = path.resolve(process.cwd(), "..", "..");
+//   if (existsSync(path.resolve(upTwo, "apps", "web"))) {
+//     return path.resolve(upTwo, "storage");
+//   }
+//   return path.resolve(__dirname, "..", "..", "..", "storage");
+// }
+
+function getStorageRoot() {
+  if (process.env.STORAGE_ROOT) {
+    return process.env.STORAGE_ROOT;
   }
-  if (existsSync(path.resolve(process.cwd(), "apps", "web"))) {
-    return path.resolve(process.cwd(), "storage");
-  }
-  const upTwo = path.resolve(process.cwd(), "..", "..");
-  if (existsSync(path.resolve(upTwo, "apps", "web"))) {
-    return path.resolve(upTwo, "storage");
-  }
-  return path.resolve(__dirname, "..", "..", "..", "storage");
+
+  const baseDir =
+    typeof __dirname === "string" ? __dirname : process.cwd();
+
+  return path.resolve(baseDir, "storage");
 }
 
 const root = getStorageRoot();
