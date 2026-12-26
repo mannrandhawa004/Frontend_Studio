@@ -1,0 +1,8 @@
+{
+  "name": "frontend-studio-web",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "./apps/web/out",
+    "not_found_handling": "404-page"
+  }
+}
